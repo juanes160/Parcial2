@@ -1,0 +1,40 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f9fc;
+  color: #333;
+}
+
+.seccion-inicial {
+  background-color: #f5f9fc;
+}
+
+input.form-control {
+  max-width: 300px;
+  border-radius: 5px;
+  background-color: #fff
+
+}
+
+.btn-danger {
+  border-radius: 5px;
+  background-color: orangered;
+ 
+  
+    
+}
+
+.seccion-final {
+  background-color: #f5f9fc; /* Cambia este color a lo que desees */
+}
+.btn-outline-primary {
+  
+}
+.p,h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.navbar-expand-lg{
+    
+}
+.btn-confirm{
+    background-color: green;
+}
